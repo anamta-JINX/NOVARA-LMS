@@ -1,0 +1,80 @@
+{
+  "books": [
+    {
+      "title": "& C:/Users/DELL/AppData/Local/Microsoft/WindowsApps/python3.13.exe \"c:/Users/DELL/OneDrive/Desktop/pythonfinal project/anum's project.py\"",
+      "author": "& C:/Users/DELL/AppData/Local/Microsoft/WindowsApps/python3.13.exe \"c:/Users/DELL/OneDrive/Desktop/pythonfinal project/anum's project.py\"",
+      "book_id": "& C:/Users/DELL/AppData/Local/Microsoft/WindowsApps/python3.13.exe \"c:/Users/DELL/OneDrive/Desktop/pythonfinal project/anum's project.py\"",
+      "status": "available"
+    },
+    {
+      "title": "run",
+      "author": "joe",
+      "book_id": "1",
+      "status": "available"
+    },
+    {
+      "title": "you",
+      "author": "jessica",
+      "book_id": "2",
+      "status": "available"
+    },
+    {
+      "title": "stranger things",
+      "author": "micheal",
+      "book_id": "3",
+      "status": "available"
+    },
+    {
+      "title": "Arcane",
+      "author": "Jinx",
+      "book_id": "4",
+      "status": "available"
+    },
+    {
+      "title": "My Name",
+      "author": "john doe",
+      "book_id": "5",
+      "status": "available"
+    },
+    {
+      "title": "five feet apart",
+      "author": "george",
+      "book_id": "6",
+      "status": "available"
+    },
+    {
+      "title": "Fault in our Stars",
+      "author": "Hazel",
+      "book_id": "7",
+      "status": "available"
+    },
+    {
+      "title": "Never have I Ever",
+      "author": "devi",
+      "book_id": "8",
+      "status": "available"
+    }
+  ],
+  "members": [
+    {
+      "name": "anamta",
+      "member_id": "12",
+      "borrowed_books": []
+    },
+    {
+      "name": "anamta",
+      "member_id": "50",
+      "borrowed_books": []
+    },
+    {
+      "name": "asd",
+      "member_id": "11",
+      "borrowed_books": []
+    },
+    {
+      "name": "asd",
+      "member_id": "1",
+      "borrowed_books": []
+    }
+  ]
+}

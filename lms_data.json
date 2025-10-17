@@ -1,0 +1,56 @@
+{
+  "user": {
+    "name": "Jane Student",
+    "role": "Student",
+    "email": "jane.student@example.com",
+    "bio": "Computer Science undergrad. Loves UI/UX and clean code."
+  },
+  "courses": [
+    {
+      "id": "CS101",
+      "title": "Intro to Computer Science",
+      "instructor": "Dr. A. Khan",
+      "progress": 42,
+      "next_due": "2025-10-22",
+      "description": "Fundamentals of algorithms, programming and problem solving.",
+      "materials": [
+        "Syllabus.pdf",
+        "Lecture1.mp4"
+      ],
+      "assignments": [
+        {
+          "id": "A1",
+          "title": "Hello World Program",
+          "due": "2025-10-10",
+          "status": "Submitted"
+        },
+        {
+          "id": "A2",
+          "title": "Basic Loops",
+          "due": "2025-10-22",
+          "status": "Pending"
+        }
+      ]
+    },
+    {
+      "id": "UI202",
+      "title": "Human-Computer Interaction",
+      "instructor": "Prof. S. Raza",
+      "progress": 73,
+      "next_due": "2025-10-18",
+      "description": "Design principles, prototyping, and usability testing.",
+      "materials": [
+        "ProjectBrief.pdf",
+        "DesignPatterns.pdf"
+      ],
+      "assignments": [
+        {
+          "id": "P1",
+          "title": "Wireframe Submission",
+          "due": "2025-10-18",
+          "status": "Pending"
+        }
+      ]
+    }
+  ]
+}
